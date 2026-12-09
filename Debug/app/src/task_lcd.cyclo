@@ -1,0 +1,7 @@
+../app/src/task_lcd.c:67:13:lcd_pulse_enable	2
+../app/src/task_lcd.c:78:13:lcd_write_nibble	1
+../app/src/task_lcd.c:87:13:lcd_send_byte	1
+../app/src/task_lcd.c:94:13:lcd_format_buffers	5
+../app/src/task_lcd.c:135:6:task_lcd_init	1
+../app/src/task_lcd.c:148:6:task_lcd_update	1
+../app/src/task_lcd.c:153:13:task_lcd_statechart	21

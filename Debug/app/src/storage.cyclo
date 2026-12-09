@@ -1,0 +1,4 @@
+../app/src/storage.c:20:6:storage_default	2
+../app/src/storage.c:36:6:storage_load	2
+../app/src/storage.c:55:6:cargar_flash	5
+../app/src/storage.c:77:6:storage_save	6

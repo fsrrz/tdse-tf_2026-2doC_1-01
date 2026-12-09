@@ -1,0 +1,7 @@
+../app/src/task_lcd.c:67:13:lcd_pulse_enable	16	static,ignoring_inline_asm
+../app/src/task_lcd.c:78:13:lcd_write_nibble	16	static
+../app/src/task_lcd.c:87:13:lcd_send_byte	16	static
+../app/src/task_lcd.c:94:13:lcd_format_buffers	56	static
+../app/src/task_lcd.c:135:6:task_lcd_init	16	static
+../app/src/task_lcd.c:148:6:task_lcd_update	16	static
+../app/src/task_lcd.c:153:13:task_lcd_statechart	8	static

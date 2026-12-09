@@ -1,0 +1,2 @@
+../app/src/task_bt_interface.c:27:6:put_actuator_bt	2
+../app/src/task_bt_interface.c:39:6:put_actuator_bt_telemetry	3

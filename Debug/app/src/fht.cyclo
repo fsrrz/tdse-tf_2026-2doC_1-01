@@ -1,0 +1,3 @@
+../app/src/fht.c:83:6:Twiddle_Init	2
+../app/src/fht.c:90:6:FHT_256_Calc	6
+../app/src/fht.c:164:6:FHT_Obtener_Magnitud_Aprox	2

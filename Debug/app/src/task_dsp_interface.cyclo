@@ -1,0 +1,5 @@
+../app/src/task_dsp_interface.c:22:6:isr_dsp_buf_ready	1
+../app/src/task_dsp_interface.c:27:6:put_dsp_modo	1
+../app/src/task_dsp_interface.c:32:6:get_dsp_clipping	1
+../app/src/task_dsp_interface.c:37:19:get_dsp_espectro	1
+../app/src/task_dsp_interface.c:42:10:get_dsp_bloques_perdidos	1

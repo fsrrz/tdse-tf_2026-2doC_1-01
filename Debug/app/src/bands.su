@@ -1,0 +1,2 @@
+../app/src/bands.c:23:6:Bands_Calc	48	static
+../app/src/bands.c:61:10:Bands_Get_Peak_Freq	40	static
