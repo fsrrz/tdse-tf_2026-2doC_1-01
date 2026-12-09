@@ -109,12 +109,13 @@ void task_sensor_init(void *parameters)
 
 		event = EV_BTN_UP;
 		p_task_sensor_dta->event = event;
-
+		/*
 		LOGGER_INFO(" ");
 		LOGGER_INFO("   %s = %lu   %s = %lu   %s = %lu",
 				    GET_NAME(index), index,
 					GET_NAME(state), (uint32_t)state,
 					GET_NAME(event), (uint32_t)event);
+					*/
 	}
 }
 

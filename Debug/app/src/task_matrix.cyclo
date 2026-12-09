@@ -1,0 +1,10 @@
+../app/src/task_matrix.c:32:16:led_index	2
+../app/src/task_matrix.c:43:13:get_led_color	9
+../app/src/task_matrix.c:77:13:write_led_pwm	3
+../app/src/task_matrix.c:89:13:build_frame	5
+../app/src/task_matrix.c:116:6:task_matrix_init	1
+../app/src/task_matrix.c:127:6:task_matrix_update	4
+../app/src/task_matrix.c:146:6:task_matrix_set_config	2
+../app/src/task_matrix.c:153:6:put_actuator_matrix	2
+../app/src/task_matrix.c:162:6:put_actuator_matrix_bands	3
+../app/src/task_matrix.c:177:6:task_matrix_dma_cplt_callback	1

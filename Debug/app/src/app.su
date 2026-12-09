@@ -1,1 +1,4 @@
-../app/src/app.c:20:6:app_init	8	static
+../app/src/app.c:64:13:dwt_init	4	static
+../app/src/app.c:72:6:app_init	16	static,ignoring_inline_asm
+../app/src/app.c:90:6:app_update	32	static,ignoring_inline_asm
+../app/src/app.c:140:6:HAL_SYSTICK_Callback	4	static

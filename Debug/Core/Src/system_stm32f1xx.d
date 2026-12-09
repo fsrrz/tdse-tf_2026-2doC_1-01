@@ -1,10 +1,10 @@
 Core/Src/system_stm32f1xx.o: ../Core/Src/system_stm32f1xx.c \
  ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h \
  ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h \
  ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h \
  ../Core/Inc/stm32f1xx_hal_conf.h \
@@ -28,10 +28,10 @@ Core/Src/system_stm32f1xx.o: ../Core/Src/system_stm32f1xx.c \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
 ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h:
 ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h:
 ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:
 ../Core/Inc/stm32f1xx_hal_conf.h:

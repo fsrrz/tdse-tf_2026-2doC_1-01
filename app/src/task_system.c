@@ -76,7 +76,7 @@ const char *p_task_system__ = "(Update by Time Code, period = 1mS)";
 
 /********************** external data declaration ****************************/
 task_system_mode_t g_task_system_mode;
-
+task_system_dta_t task_system_dta_list[SYSTEM_DTA_QTY];
 /********************** external functions definition ************************/
 void task_system_init(void *parameters)
 {

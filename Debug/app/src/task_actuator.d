@@ -5,10 +5,10 @@ app/src/task_actuator.o: ../app/src/task_actuator.c ../Core/Inc/main.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h \
  ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h \
  ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h \
  ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h \
@@ -26,10 +26,10 @@ app/src/task_actuator.o: ../app/src/task_actuator.c ../Core/Inc/main.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h \
  ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/board.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/app.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator_attribute.h \
- C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator.h
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/board.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/app.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator_attribute.h \
+ C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator.h
 ../Core/Inc/main.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:
 ../Core/Inc/stm32f1xx_hal_conf.h:
@@ -37,10 +37,10 @@ app/src/task_actuator.o: ../app/src/task_actuator.c ../Core/Inc/main.h \
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h:
 ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h:
 ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/core_cm3.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_version.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_compiler.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Include/cmsis_gcc.h:
 ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h:
@@ -58,7 +58,7 @@ C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/Drivers/CMSIS/Inc
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h:
 ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/board.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/app.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator_attribute.h:
-C:/Users/Cami/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/board.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/app.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator_attribute.h:
+C:/Users/maiza/STM32CubeIDE/workspace_1.19.0/AnalizadorEspectro/app/inc/task_actuator.h:

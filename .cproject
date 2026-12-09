@@ -173,14 +173,14 @@
 	</storageModule>
 	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
 	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets"/>
+	<storageModule moduleId="refreshScope"/>
 	<storageModule moduleId="scannerConfiguration">
 		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
-		<scannerConfigBuildInfo instanceId="com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.428974877;com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.428974877.;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.967466671;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c.264046503">
+		<scannerConfigBuildInfo instanceId="com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.964145639;com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.964145639.;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.1778242815;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c.698377793">
 			<autodiscovery enabled="false" problemReportingEnabled="true" selectedProfileId=""/>
 		</scannerConfigBuildInfo>
-		<scannerConfigBuildInfo instanceId="com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.release.789612176;com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.release.789612176.;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.571045756;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c.226499509">
+		<scannerConfigBuildInfo instanceId="com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.release.1863142479;com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.release.1863142479.;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.2051955759;com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.input.c.524279672">
 			<autodiscovery enabled="false" problemReportingEnabled="true" selectedProfileId=""/>
 		</scannerConfigBuildInfo>
 	</storageModule>
-	<storageModule moduleId="refreshScope"/>
 </cproject>
