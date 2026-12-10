@@ -85,7 +85,7 @@ El display se controla directamente por GPIO en interfaz de 4 bits (`RS`, `E`, `
 | Pin 15 | `A` (`LED+` Backlight) | — | `CN6` Pin 5 (`5V`) | Luz de fondo a `5 V` (con resistencia limitadora de 100 Ω–220 Ω si el módulo no la incluye). |
 | Pin 16 | `K` (`LED-` Backlight) | — | `CN6` / `CN5` | Tierra común. |
 
-> Al fijar `RW` a `GND`, los 6 pines del STM32 trabajan exclusivamente como salidas unidireccionales. Los `3,3 V` del microcontrolador superan el umbral mínimo de nivel alto ($V_{IH} \ge 2,2\text{ V}$) del controlador HD44780 alimentado a `5 V`, sin riesgo de retorno de `5 V` hacia la Nucleo.
+Al fijar `RW` a `GND`, los 6 pines del STM32 trabajan exclusivamente como salidas unidireccionales. Los `3,3 V` del microcontrolador superan el umbral mínimo de nivel alto ($V_{IH} \ge 2,2\text{ V}$) del controlador HD44780 alimentado a `5 V`, sin riesgo de retorno de `5 V` hacia la Nucleo.
 
 ### 2.4. Módulo Bluetooth BLE (`HM-10`)
 
