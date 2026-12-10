@@ -147,7 +147,7 @@ En esta sección se detalla la prueba de integración final, validando el correc
 
 ## 6. Esquema Eléctrico y Vistas de Cableado
 
-A continuación se presenta el conexionado final de los componentes. El detalle completo de pines y cableado físico se encuentra en [MANUAL_CONEXIONADO.md](./MANUAL_CONEXIONADO.md).
+A continuación se presenta el conexionado final de los componentes. El detalle completo de pines y cableado físico se encuentra en conexiones.md que se encuentra en este mismo repositorio.
 
 **Esquema Eléctrico:**
 [A COMPLETAR: Pegar captura del esquema eléctrico]
