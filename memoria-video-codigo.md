@@ -6,7 +6,7 @@
 **Integrantes:**
 - MAIZARES BRUNO — Padrón: [112959]
 - SORROZA FAUSTO — Padrón: [112909]
-- CINGOLANI CAMILO — Padrón: [112744]
+- CINGOLANI CAMILO — Padrón: [112744] 
  
 **Fecha:** 2do Cuatrimestre de 2026 
 
