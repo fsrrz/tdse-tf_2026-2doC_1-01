@@ -1,0 +1,6 @@
+../app/src/task_system.c:81:6:task_system_init	32	static
+../app/src/task_system.c:132:6:task_system_update	16	static
+../app/src/task_system.c:155:6:task_system_normal_statechart	16	static
+../app/src/task_system.c:248:6:task_system_setup_statechart	16	static
+../app/src/task_system.c:342:6:task_system_falla_statechart	16	static
+../app/src/task_system.c:422:6:task_system_set_mode	16	static

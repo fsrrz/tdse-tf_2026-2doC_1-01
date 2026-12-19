@@ -1,0 +1,6 @@
+../app/src/task_bt.c:53:13:bt_format_frame	72	static
+../app/src/task_bt.c:98:13:bt_start_dma_tx	8	static
+../app/src/task_bt.c:112:6:task_bt_init	24	static
+../app/src/task_bt.c:131:6:task_bt_update	16	static
+../app/src/task_bt.c:136:6:task_bt_tx_cplt_callback	4	static
+../app/src/task_bt.c:141:13:task_bt_statechart	8	static

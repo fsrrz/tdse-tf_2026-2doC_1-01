@@ -1,0 +1,11 @@
+../app/src/task_dsp.c:78:13:dsp_eval_block_saturation	24	static
+../app/src/task_dsp.c:98:13:dsp_update_clipping_hysteresis	16	static
+../app/src/task_dsp.c:130:13:dsp_run_spectrum_pipeline	32	static
+../app/src/task_dsp.c:178:13:task_dsp_statechart	16	static
+../app/src/task_dsp.c:219:6:task_dsp_set_isr_half	16	static
+../app/src/task_dsp.c:230:6:task_dsp_set_modo_interno	16	static
+../app/src/task_dsp.c:255:6:task_dsp_is_clipping	4	static
+../app/src/task_dsp.c:260:19:task_dsp_get_espectro_ptr	4	static
+../app/src/task_dsp.c:265:10:task_dsp_get_lost_blocks	4	static
+../app/src/task_dsp.c:271:6:task_dsp_init	16	static
+../app/src/task_dsp.c:292:6:task_dsp_update	16	static
