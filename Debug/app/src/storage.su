@@ -1,0 +1,4 @@
+../app/src/storage.c:20:6:storage_default	16	static
+../app/src/storage.c:36:6:storage_load	24	static
+../app/src/storage.c:55:6:cargar_flash	32	static
+../app/src/storage.c:77:6:storage_save	64	static
